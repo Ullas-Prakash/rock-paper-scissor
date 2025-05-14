@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Game_Dev</title>
+  </head>
+
+  <body>
+    <div>
+      <p>Play the Rock Paper Scissors game here</p>
+    </div>
+    
+    <button onclick="
+      play('rock');
+    ">ROCK</button>
+
+    <button onclick="
+      play('paper');    
+    ">PAPER</button>
+
+    <button onclick="
+      play('scissors');
+    ">SCISSORS</button>
+
+    <button onclick="
+      reset();
+    ">Reset</button>
+
+    <button onclick="
+      chkscore();    
+    ">Check Score</button>
+
+    <p><br>Play and see results here</p>
+    <p class="result"><br></p>
+
+    <script src="scripts/RPS.js"></script>
+  </body>
+</html>
